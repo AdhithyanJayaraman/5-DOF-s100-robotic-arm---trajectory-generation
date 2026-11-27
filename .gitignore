@@ -1,13 +1,14 @@
-# Virtual Environment
+# Virtual Environments
 venv/
+.venv/
+robotic_arm/
 env/
 ENV/
 
 # Python Cache & Bytecode
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 
 # Operating System Files
 .DS_Store
